@@ -85,7 +85,7 @@ The syntax is intentionally familiar—Python's indentation-based structure is r
 
 ### Why not English?
 
-English is already an agent framework—we're not replacing it, we're structuring it. Plain English doesn't distinguish sequential from parallel, doesn't specify retry counts, doesn't scope variables. OpenProse uses English exactly where ambiguity is a feature (inside `**...**`), and structure everywhere else. The fourth wall syntax lets you lean on AI judgment precisely when you want to.
+English is already an agent framework—we're not replacing it, we're structuring it. Clear Language doesn't distinguish sequential from parallel, doesn't specify retry counts, doesn't scope variables. OpenProse uses English exactly where ambiguity is a feature (inside `**...**`), and structure everywhere else. The fourth wall syntax lets you lean on AI judgment precisely when you want to.
 
 ### Why not YAML?
 
